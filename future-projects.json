@@ -1,0 +1,23 @@
+[
+  {
+    "id": "f1",
+    "title": "React Dashboard",
+    "description": "Data analytics dashboard with Chart.js showing interactive graphs and live statistics.",
+    "eta": "Coming Soon",
+    "tags": ["React", "Chart.js"]
+  },
+  {
+    "id": "f2",
+    "title": "Expense Tracker",
+    "description": "Full-stack tracker with Node.js backend, MongoDB, and a clean React frontend.",
+    "eta": "In Progress",
+    "tags": ["React", "Node.js", "MongoDB"]
+  },
+  {
+    "id": "f3",
+    "title": "Recipe Finder",
+    "description": "Search recipes by ingredients using Spoonacular API, save favorites, generate shopping lists.",
+    "eta": "Planned",
+    "tags": ["React", "API"]
+  }
+]

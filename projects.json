@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "title": "Calculator",
+    "description": "A clean, fully functional calculator with keyboard support, history log, and smooth button animations.",
+    "category": "Mini Apps",
+    "tags": ["HTML", "CSS", "JavaScript"],
+    "gradient": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+    "initials": "CA",
+    "liveDemo": "#",
+    "sourceCode": "#",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "title": "Tic Tac Toe",
+    "description": "Two-player game with win/draw detection, score tracking, and smooth restart functionality.",
+    "category": "Games",
+    "tags": ["JavaScript", "CSS Grid"],
+    "gradient": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
+    "initials": "TT",
+    "liveDemo": "#",
+    "sourceCode": "#",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "title": "Weather App",
+    "description": "Real-time weather via OpenWeatherMap API showing temperature, humidity, wind, and 5-day forecast.",
+    "category": "Mini Apps",
+    "tags": ["JavaScript", "API", "CSS"],
+    "gradient": "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)",
+    "initials": "WA",
+    "liveDemo": "#",
+    "sourceCode": "#",
+    "featured": true
+  },
+  {
+    "id": 4,
+    "title": "Stopwatch",
+    "description": "Precise stopwatch with lap recording, pause/resume, and reset. Millisecond accuracy.",
+    "category": "Mini Apps",
+    "tags": ["JavaScript", "HTML", "CSS"],
+    "gradient": "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)",
+    "initials": "SW",
+    "liveDemo": "#",
+    "sourceCode": "#",
+    "featured": false
+  },
+  {
+    "id": 5,
+    "title": "Quiz App",
+    "description": "Interactive multiple-choice quiz with score tracking and result summary screen.",
+    "category": "Mini Apps",
+    "tags": ["JavaScript", "HTML", "CSS"],
+    "gradient": "linear-gradient(135deg, #fa709a 0%, #fee140 100%)",
+    "initials": "QZ",
+    "liveDemo": "#",
+    "sourceCode": "#",
+    "featured": false
+  },
+  {
+    "id": 6,
+    "title": "To-Do List",
+    "description": "Task manager with add, delete, complete, and filter. Persists via localStorage.",
+    "category": "Mini Apps",
+    "tags": ["JavaScript", "LocalStorage"],
+    "gradient": "linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%)",
+    "initials": "TD",
+    "liveDemo": "#",
+    "sourceCode": "#",
+    "featured": false
+  }
+]
